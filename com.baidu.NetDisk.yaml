@@ -140,9 +140,9 @@ modules:
       - type: extra-data
         filename: baidunetdisk.rpm
         only-arches: [x86_64]
-        url: https://pkg-ant.baidu.com/issue/netdisk/LinuxGuanjia/8.9.7/baidunetdisk-8.9.7.x86_64.rpm
-        sha256: 46aea8a0b6784e43037e6f7c88eef2e784ca80510222bd004ad02b09d005598e
-        size: 199142376
+        url: https://pkg-ant.baidu.com/issue/netdisk/LinuxGuanjia/8.11.2/baidunetdisk-8.11.2.x86_64.rpm
+        sha256: 5d2af796c9cf62d36de54754c9021a090dae01e50bcc2d03b7a99659dfce268d
+        size: 201438448
         x-checker-data:
           type: json
           url: https://pan.baidu.com/disk/cmsdata?do=client
